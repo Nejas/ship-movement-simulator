@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ship Movement</string>
+    <string name="displacement">Displacement(т):</string>
+    <string name="displacement2">Displacement:</string>
+    <string name="distance">Distance traveled:</string>
+    <string name="speed2">Initial velocity:</string>
+    <string name="speed">Initial velocity(m/s):</string>
+    <string name="resistance">Resistance:</string>
+    <string name="ship_characteristics">Ship characteristics</string>
+    <string name="ship_image">Ship image:</string>
+    <string name="speedTarget2">Target velocity:</string>
+    <string name="speedTarget">Target velocity(m/s):</string>
+    <string name="time">Travel time:</string>
+    <string name="metr_seconds">m/s</string>
+    <string name="metr">m</string>
+    <string name="minutes">min</string>
+    <string name="switch_lang">En</string>
+    <string name="stop_engine">Stop engine</string>
+    <string name="back">Back</string>
+    <string name="grafic_name">Chart of speed and distance</string>
+    <string name="save_method">Save method</string>
+    <string name="select_folder">Select folder</string>
+    <string name="specify_filename">Specify filename</string>
+    <string name="save_to_downloads">Save to Downloads</string>
+    <string name="file_saved_to_downloads">File saved to Downloads: %s</string>
+    <string name="file_saved_internal">File saved: %s</string>
+    <string name="save_error">Save error: %s</string>
+    <string name="storage_permission_required">Storage permission required to save files</string>
+    <string name="file_saved_success">File saved successfully</string>
+    <string name="unknown_error">Unknown error</string>
+    <string name="null_input">Input value</string>
+    <string name="speed_difference">The initial speed should be higher than the target speed</string>
+    <string name="less_than0">Enter a value greater than 0</string>
+    <string name="correct_value_toast">Please enter valid numeric values!</string>
+    <string name="catch_value">An error occurred:</string>
+    <string name="speedLegend">Speed (m/s)</string>
+    <string name="distanceLegend">Distance (m)</string>
+
+
+</resources>

@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name" translatable="false">Ship Movement</string>
+    <string name="ship_image">Изображение корабля</string>
+    <string name="ship_characteristics">Характеристики судна</string>
+    <string name="displacement">Водоизмещение(т):</string>
+    <string name="displacement2">Водоизмещение:</string>
+    <string name="speed">Нач. скорость(м/c):</string>
+    <string name="speed2">Нач. скорость:</string>
+    <string name="speedTarget">Целевая скорость(м/c):</string>
+    <string name="speedTarget2">Целевая скорость:</string>
+    <string name="resistance">Коэф. сопротивления:</string>
+    <string name="distance">Пройденное расстояние:</string>
+    <string name="time">Время движения:</string>
+    <string name="metr_seconds">м/c</string>
+    <string name="metr">м</string>
+    <string name="minutes">мин</string>
+    <string name="switch_lang">Рус</string>
+    <string name="stop_engine">Остановить двигатель</string>
+    <string name="back">Назад</string>
+    <string name="grafic_name">График скорости и расстояния</string>
+    <string name="save_method">Сохранить как?</string>
+    <string name="select_folder">Выберите папку</string>
+    <string name="specify_filename">Укажите имя файла</string>
+    <string name="save_to_downloads">Сохранить в загрузки</string>
+    <string name="file_saved_to_downloads">Файл сохранён: %s</string>
+    <string name="file_saved_internal">Файл сохранён: %s</string>
+    <string name="save_error">Ошибка сохранения: %s</string>
+    <string name="storage_permission_required">Требуется разрешение на сохранение файла</string>
+    <string name="file_saved_success">Файл сохранён</string>
+    <string name="unknown_error">Неизвестная ошибка</string>
+    <string name="null_input">Введите значение</string>
+    <string name="speed_difference">Начальная скорость должна быть больше целевой</string>
+    <string name="less_than0">Введите значение больше 0</string>
+    <string name="correct_value_toast">Пожалуйста, введите корректные числовые значения</string>
+    <string name="catch_value">Произошла ошибка:</string>
+    <string name="speedLegend">Скорость (м/c)</string>
+    <string name="distanceLegend">Расстояние (м)</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sea_blue">#FF0288D1</color>
+    <color name="card_background">#801E88E5</color> <!-- Полупрозрачный синий -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="button_color">#FF5252</color>
+</resources>
