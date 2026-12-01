@@ -60,6 +60,4 @@ This makes the repository much easier to evaluate at a glance.
 
 Before making the repository public, add screenshots, set a short GitHub description such as `Android vessel deceleration simulator built with Kotlin`, and pin the repository on your profile.
 
-## License
 
-Distributed under the [MIT License](LICENSE).
